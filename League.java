@@ -77,7 +77,7 @@ public void simMatch(Matchup game){ //simulates a match between 2 ai teams
 
 
     int score1 = randomInt(5);
-    int score2 = randomInt(5);   //randommized score - no logic
+    int score2 = randomInt(5);   //randomized score - no logic
 
     team1.addGoal(score1);
     team2.addGoal(score2);          //adding stats for future detailed table
@@ -160,22 +160,30 @@ public void simWeek() {
     }
     System.out.println("\t\t\t\t\t\t\t" + currentUserMatch);
 }
-public void sortTeams(){
+public void sortTeams() {
+
     for(int i = 0; i < teams.size(); i++)
     {
         for(int j = i + 1; j < teams.size(); j++)
         {
-            if(teams.get(j).getPoints() >              //sort teams in the table by most points -- later add tiebreakers
-            teams.get(i).getPoints())
+            // Move team j ahead of team i if Team J has more points, or both teams have the same points but team J has a better goal difference
+    
+            if (teams.get(j).getPoints() > teams.get(i).getPoints() || (teams.get(j).getPoints() == teams.get(i).getPoints()
+            && teams.get(j).getGoalDif() > teams.get(i).getGoalDif()) || (teams.get(j).getPoints() == teams.get(i).getPoints()   
+            && teams.get(j).getGoalDif() == teams.get(i).getGoalDif() && teams.get(j).getGoals() > teams.get(i).getGoals())
+                )
             {
-            leagueTeam temp = teams.get(i);
-            teams.set(i, teams.get(j));
-            teams.set(j, temp);
+                leagueTeam temp = teams.get(i);
+                teams.set(i, teams.get(j));
+                teams.set(j, temp);
             }
+            
         }
     }
-    
 }
+    
+    
+
 
 public static leagueTeam findTeam(String name)
 {

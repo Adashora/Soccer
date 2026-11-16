@@ -2,7 +2,7 @@ import java.util.Scanner;
 
 public class Match {
 
-    public static void pause(int a){ //puse in milliseconds
+    public static void pause(int a){ //pause in milliseconds
 
 
         try
@@ -191,7 +191,7 @@ public class Match {
                 }
                 if (chance == 4){
 
-                    event(i, "Yellow crad for Underdog FC");
+                    event(i, "Yellow card for Underdog FC");
                 }
                 if (chance == 5){
 

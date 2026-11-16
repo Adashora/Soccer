@@ -52,6 +52,9 @@ public class leagueTeam
     public int getGoalDif(){
         return goalDif;
     }
+    public int getGoals(){
+        return goalsFor;
+    }
     public void addPoints(int amount){ points += amount; }
 
     public void addGoal(int goals){

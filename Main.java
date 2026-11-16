@@ -5,15 +5,17 @@ import java.util.Arrays;;
 public class Main
 {
 
-    /* TO-DO LIST NOVEMBER 6TH
+    /* TO-DO LIST NOVEMBER 12TH
         -- Minor Goals --
-        - formate league table better
+        - format league table better
         - make schedule random
+        - stength has no meaning right now (scrap / reform)
 
 
-        1: complete goals and goal difference
+        1: complete goals and goal difference (DONE)
         - add to table (DONE)
-        - make goal difference the tiebreaker
+        - make goal difference the tiebreaker (DONE)
+        
         3: make wins and losses affect morale
         - look over how morale affects strength
         - does strength still affect users games?
@@ -31,6 +33,8 @@ public class Main
         - transfers
         - rosters
         - Halftime subs
+        - Stats
+        - players added to event messages
         - Overalls
         4: Create whole main me nu to choose game mode
         - tounrmanet mode
