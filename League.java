@@ -197,29 +197,28 @@ public static leagueTeam findTeam(String name)
 
     return null;
 }
-public void printTable(){
-    
+ 
+public void printTable() {
+
     sortTeams();
 
-    System.out.println("\n\t\t\t\t\t\t\t===== LEAGUE TABLE =====");
+    System.out.println("\n\t\t\t\t\t\t\t===== LEAGUE TABLE =====\n");
+    System.out.printf("\t\t\t\t\t\t\t%-4s %-15s %-4s %-4s%n",
+                      "Pos", "Team", "Pts", "GD");
+    System.out.println("\t\t\t\t\t\t\t--------------------------------");
 
     for(int i = 0; i < teams.size(); i++)
     {
         teams.get(i).setGoaldif();
-        System.out.println("\t\t\t\t\t\t\t" + 
-            (i + 1) + ". " + teams.get(i).getName() + " - " + teams.get(i).getPoints() + " pts"
-         + " - " + teams.get(i).getGoalDif());
+        System.out.printf("\t\t\t\t\t\t\t%-4d %-15s %-4d %+4d%n",
+            i + 1,
+            teams.get(i).getName(),
+            teams.get(i).getPoints(),
+            teams.get(i).getGoalDif());
     }
-
-    try
-        {
-            Thread.sleep(1000);
-        }
-        catch (InterruptedException e)
-        {
-            e.printStackTrace();
-        }
 }
+        
+
 
 }
 

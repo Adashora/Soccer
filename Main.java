@@ -36,8 +36,8 @@ public class Main
         - Stats
         - players added to event messages
         - Overalls
-        4: Create whole main me nu to choose game mode
-        - tounrmanet mode
+        4: Create whole main menu to choose game mode
+        - tournament mode
             - champions league
             - international
         - season mode
